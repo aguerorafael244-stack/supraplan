@@ -1,0 +1,8 @@
+
+{
+  "name": "SupraPlan Performance Tracking",
+  "description": "A high-performance workout tracking system with automated top-set calculations and elite performance metrics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
